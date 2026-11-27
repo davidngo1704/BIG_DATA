@@ -7,3 +7,13 @@ Bà Chát Nguyen
 Ông Việt Nguyen
 
 => Đẻ ra thằng cu con Ngô Thành Đại
+
+Họ Hàng Xa:
+Ngô Bảo Châu
+Ngô Xuân Bách
+Lê Duy Bách
+Phạm Văn Bách
+Phạm Văn Tùng
+Phạm Văn Sơn
+Nguyễn Phương Thảo
+Phạm Văn Lâm
