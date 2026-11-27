@@ -11,3 +11,7 @@ Nick Liên Minh:
 davidngo1704/daikmhd1998
 Nick Đột Kích
 davidngo1704/Davidkmhd!1
+
+- Đào Huyền Đã Bỏ Thanh JR. để yêu Nguyễn Văn Thái và Phạm Văn Tùng
+- Nguyễn Thanh Thanh lên làm Tổng Bí Thư thay TÔ LÂM
+- TÔ LÂM lên làm Chủ Tịch Vũ Trụ
