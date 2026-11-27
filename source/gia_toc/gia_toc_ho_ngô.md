@@ -6,7 +6,7 @@ Mẹ Nguyễn Thị Vui
 Bà Chát Nguyen
 Ông Việt Nguyen
 
-=> Đẻ ra thằng cu con Ngô Thành Đại
+=> Đẻ ra thằng cu con Ngô Thành Đại, lớn lên thành Ngô Bảo Đại
 
 Họ Hàng Xa:
 Ngô Bảo Châu
@@ -17,3 +17,4 @@ Phạm Văn Tùng
 Phạm Văn Sơn
 Nguyễn Phương Thảo
 Phạm Văn Lâm
+
