@@ -18,3 +18,14 @@ Phạm Văn Sơn
 Nguyễn Phương Thảo
 Phạm Văn Lâm
 
+Người đã chết
+- Ngô Gia Viễn
+- Ngô Gia Lục
+- Hoàng thị choi
+- Ngô Gia Hào
+- Ông Quý
+- Bà Quý
+- Ông Vạn 
+- Bà Vạn
+- Ông Cận
+- Bà Cận
